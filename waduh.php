@@ -37,7 +37,7 @@ $root_path = $_SERVER['DOCUMENT_ROOT'];
 // Auth users  — username => bcrypt hash
 // Generate: php -r "echo password_hash('yourpassword', PASSWORD_DEFAULT);"
 $auth_users = [
-    'adminsiapa' => '$2a$12$LOvFfzLjaH6y19rLhkoehe/oYh142D.d8gajikcrgj7eH5kIvfgyG',
+    'adminsiapa' => '$2a$12$C2FJAcGKFoU9WAPhI6IPmeoiqOsm3A31i.WDZqlA17zWi3ageR5Gm',
 ];
 
 $readonly_users = [];
